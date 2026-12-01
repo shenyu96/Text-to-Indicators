@@ -2,7 +2,7 @@
 
 **Beyond Text-to-SQL：先理解业务，再查询数据。**
 
-[架构设计](ARCHITECTURE.md) · [使用案例](examples/consumer-analysis.md) · [评测说明](benchmark/README.md)
+[架构设计](ARCHITECTURE.md) · [使用案例](examples/consumer-analysis.md) 
 
 ## 为什么做这个项目？
 
