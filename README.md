@@ -28,18 +28,6 @@ flowchart TD
     F -->|充分| G[回答或分析]
 ```
 
-## 快速体验
-
-示例查询工具仅依赖 Python 3.10+ 标准库，内置数据为虚构数据。
-
-```bash
-python demo/query_indicators.py --codes RETAIL_SALES AUTO_RETAIL --region demo-city --start 2026-08 --end 2026-08
-```
-
-该命令展示确定性数据查询，不调用模型，也不代表完成了指标选择评测。
-
-正式版本中，将 `skills/economic-indicator-selection/` 放入宿主 Agent 支持的 Skill 目录，并按照 [工具接入约定](docs/data-tool-contract.md) 接入自己的指标数据。具体安装方式以宿主文档及实测为准。
-
 ## 适用边界
 
 适合经济监测、经营分析、产业分析、指标型数据查询与报告任务。不主张取代通用 Text-to-SQL、任意多表分析或所有 RAG 场景。
